@@ -1,5 +1,3 @@
-// Vercel serverless function: POST /api/plan
-// Gen AI service: Google Gemini API (set GEMINI_API_KEY in Vercel env vars)
 export default async function handler(req, res) {
   if (req.method !== "POST") return res.status(405).json({ error: "POST only" });
   const key = process.env.GEMINI_API_KEY;
